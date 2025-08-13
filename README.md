@@ -312,8 +312,4 @@ Planned features for future versions:
 
 ## License
 
-This project is open source and available under the MIT License.
-
----
-
-**COOL Compiler v1.0** - A complete compiler implementation for educational and
+Use it to your will. Nothing is licensed here :>
